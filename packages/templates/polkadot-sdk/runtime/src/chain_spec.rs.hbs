@@ -1,0 +1,11 @@
+use sc_service::ChainType;
+
+pub fn genesis_config() -> ChainType {
+    ChainType::Development
+}
+
+pub fn token_parameters() -> (u128, u128) {
+    let supply: u128 = {{supply}};
+    let existential_deposit: u128 = {{existentialDeposit}};
+    (supply, existential_deposit)
+}

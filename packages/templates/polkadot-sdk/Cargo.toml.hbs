@@ -1,0 +1,12 @@
+[workspace]
+members = ["runtime"]
+
+[package]
+name = "dotstudio-node"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+{{#each runtime_crate_dependencies}}
+{{this}}
+{{/each}}

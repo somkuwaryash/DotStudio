@@ -1,0 +1,16 @@
+#![cfg_attr(not(feature = "std"), no_std)]
+
+use frame_support::construct_runtime;
+
+construct_runtime!(
+    pub enum Runtime {
+        System: frame_system,
+        {{#each pallets}}
+        {{{this}}}
+        {{/each}}
+        {{#each governance}}
+        {{{this}}}
+        {{/each}}
+        {{{consensus}}}
+    }
+);
